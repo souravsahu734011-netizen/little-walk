@@ -1,38 +1,257 @@
-﻿<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#21483b">
-<meta name="description" content="An evening walk invitation for a cinnamon girl with sunflower vibes."><title>A Little Walk? 🌻</title>
-<style>
-:root{--forest:#21483b;--forest-dark:#17372e;--leaf:#4d7057;--cream:#fff9ee;--paper:#fffdf7;--gold:#e5b95e;--cinnamon:#a45d3c;--ink:#294439;--soft:#6d7b6e}*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:ui-serif,Georgia,"Times New Roman",serif}body{min-height:100svh;min-height:100dvh;display:grid;place-items:center;padding:max(18px,env(safe-area-inset-top)) 16px max(18px,env(safe-area-inset-bottom));overflow-x:hidden;overflow-y:auto;background:radial-gradient(ellipse at 50% 17%,#526d50 0,#294a3d 47%,#19382f 100%);color:var(--ink)}body:before,body:after{content:"";position:fixed;border:1px solid rgba(235,208,154,.18);border-radius:50%;pointer-events:none}body:before{width:370px;height:370px;top:-260px;right:-190px}body:after{width:310px;height:310px;bottom:-230px;left:-165px}.wrap{width:min(100%,430px);position:relative;z-index:1}.card{position:relative;width:100%;padding:27px 25px 25px;text-align:center;border-radius:27px;background:linear-gradient(155deg,#fffdf8 0%,#fff8ea 100%);border:1px solid rgba(255,255,255,.76);box-shadow:0 28px 80px rgba(11,31,24,.28),0 3px 12px rgba(11,31,24,.09);overflow:hidden;animation:appear .55s ease both}.card:before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;top:-137px;left:calc(50% - 90px);background:rgba(229,185,94,.12)}.topline{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:9px;color:var(--leaf);font:600 10px/1.4 system-ui,sans-serif;letter-spacing:.17em;text-transform:uppercase}.topline .dot{width:4px;height:4px;border-radius:50%;background:var(--gold)}.flower{display:block;width:133px;height:139px;margin:10px auto 9px;filter:drop-shadow(0 8px 8px rgba(96,74,37,.12));animation:bob 4s ease-in-out infinite}.eyebrow{margin-top:0;color:var(--cinnamon);font:600 10px/1.5 system-ui,sans-serif;letter-spacing:.19em;text-transform:uppercase}h1{margin:10px 0 0;color:var(--forest-dark);font-size:clamp(37px,10vw,49px);line-height:.99;font-weight:500;letter-spacing:-.048em}h1 em{display:block;margin-top:5px;color:var(--cinnamon);font-weight:400} .message{max-width:330px;margin:16px auto 0;color:var(--soft);font-size:15px;line-height:1.65}.message strong{color:var(--leaf);font-weight:600}.buttons{display:flex;flex-direction:column;align-items:stretch;gap:11px;margin:22px auto 0;width:min(100%,300px)}.btn{min-height:51px;padding:14px 19px;border-radius:999px;font:650 14px/1.25 system-ui,sans-serif;letter-spacing:.01em;cursor:pointer;transition:font-size .22s ease,padding .22s ease,transform .2s ease,box-shadow .2s ease,background .2s ease;-webkit-tap-highlight-color:transparent;touch-action:manipulation}.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.yes{border:1px solid var(--forest);background:var(--forest);color:#fff9ec;box-shadow:0 6px 17px rgba(33,72,59,.2)}.yes:hover{background:#2c5949;transform:translateY(-1px)}.no{border:1px solid rgba(41,68,57,.18);background:rgba(255,255,255,.44);color:#657568}.no:hover{background:#fff}.hint{min-height:18px;margin:13px 0 0;color:#989487;font:10px/1.5 system-ui,sans-serif;letter-spacing:.045em}.hint.show{color:#8b7251}.bottom-note{margin:14px 0 0;color:#b0a38c;font:9px/1.4 system-ui,sans-serif;letter-spacing:.15em;text-transform:uppercase}.success{display:none;min-height:420px;align-content:center;justify-items:center;padding:32px 25px}.success.visible{display:grid;animation:appear .45s ease both}.invite.hidden{display:none}.success .flower{width:154px;height:161px;margin:0 auto 18px}.success h2{margin:0;color:var(--forest-dark);font-size:clamp(36px,9.5vw,48px);line-height:1.02;font-weight:500;letter-spacing:-.045em}.success h2 span{display:block;color:var(--cinnamon);font-style:italic;font-weight:400}.success p{max-width:290px;margin:17px auto 0;color:var(--soft);font-size:15px;line-height:1.7}.success .smile{margin-top:16px;color:var(--leaf);font-size:20px}.petal{position:fixed;z-index:5;top:-22px;color:#f2d07f;pointer-events:none;animation:fall 3.2s ease-in forwards}@keyframes appear{from{opacity:0;transform:translateY(8px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-5px) rotate(1deg)}}@keyframes fall{to{transform:translate(var(--drift),105vh) rotate(270deg);opacity:.15}}@media(max-height:690px){.card{padding:17px 22px 16px}.flower{width:103px;height:108px;margin:3px auto 4px}.message{margin-top:11px}.buttons{margin-top:15px}.hint{margin-top:8px}.bottom-note{margin-top:8px}.success{min-height:390px}.success .flower{width:125px;height:132px}}@media(min-width:700px){body{padding:28px}.card{padding:31px 34px 29px}.flower{width:145px;height:151px}.success{min-height:480px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7e9e8" />
+  <title>A Little Walk?</title>
+  <style>
+    :root {
+      --ink: #51434a;
+      --muted: #897780;
+      --rose: #c77f91;
+      --rose-dark: #a95f75;
+      --cream: #fffaf7;
+      --blush: #f7e9e8;
+      --lavender: #eee9f4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100svh;
+      color: var(--ink);
+      font-family: ui-rounded, "Avenir Next", Avenir, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at 12% 12%, rgba(255,255,255,.9), transparent 28%),
+        radial-gradient(circle at 88% 18%, rgba(226,205,220,.7), transparent 30%),
+        linear-gradient(145deg, #f8eeee 0%, #f4e9ed 48%, #eeeaf3 100%);
+      display: grid;
+      place-items: center;
+      padding: 22px 16px;
+      overflow-x: hidden;
+    }
+    .grain {
+      position: fixed; inset: 0; pointer-events: none; opacity: .13;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E");
+    }
+    .card {
+      width: min(100%, 460px);
+      position: relative;
+      text-align: center;
+      padding: clamp(25px, 7vw, 42px) clamp(20px, 6vw, 36px) 30px;
+      border: 1px solid rgba(255,255,255,.8);
+      border-radius: 30px;
+      background: rgba(255,250,247,.78);
+      box-shadow: 0 24px 70px rgba(112,75,91,.13), inset 0 1px 0 white;
+      backdrop-filter: blur(14px);
+      animation: arrive .8s ease both;
+    }
+    @keyframes arrive { from { opacity: 0; transform: translateY(15px) scale(.985); } to { opacity: 1; transform: none; } }
+    .photo {
+      height: 190px;
+      width: 100%;
+      overflow: hidden;
+      border-radius: 22px;
+      margin-bottom: 27px;
+      position: relative;
+      background: linear-gradient(160deg, #d9c7cf, #a99aab 48%, #746d7d);
+    }
+    .photo::before {
+      content: "";
+      position: absolute; inset: 0;
+      background:
+        linear-gradient(180deg, rgba(35,31,43,.02), rgba(35,31,43,.28)),
+        radial-gradient(ellipse at 50% 100%, #3d3c4c 0 12%, transparent 13%),
+        linear-gradient(115deg, transparent 0 24%, rgba(255,244,218,.55) 24.5% 25%, transparent 25.5% 72%, rgba(255,244,218,.35) 72.5% 73%, transparent 73.5%);
+    }
+    .moon {
+      position: absolute; width: 58px; height: 58px; border-radius: 50%;
+      background: #fff2d9; right: 15%; top: 17%;
+      box-shadow: 0 0 35px rgba(255,239,210,.55);
+    }
+    .hill {
+      position: absolute; bottom: -38px; width: 120%; height: 115px; left: -10%;
+      border-radius: 50% 50% 0 0; background: #777184; transform: rotate(-5deg);
+    }
+    .hill.two { bottom: -57px; left: 15%; background: #555665; transform: rotate(7deg); }
+    .path {
+      position: absolute; bottom: -25px; left: 42%; width: 30%; height: 115px;
+      background: linear-gradient(90deg, rgba(245,220,199,.2), rgba(255,238,213,.85), rgba(245,220,199,.2));
+      clip-path: polygon(42% 0, 58% 0, 100% 100%, 0 100%);
+      filter: blur(1px);
+    }
+    .eyebrow {
+      margin: 0 0 13px; text-transform: uppercase; letter-spacing: .22em;
+      font-size: 10px; font-weight: 700; color: #aa8291;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400; font-size: clamp(34px, 9vw, 47px);
+      line-height: 1.08; letter-spacing: -.04em; margin: 0 0 15px;
+      color: #624b58;
+    }
+    .question {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(21px, 5.5vw, 25px); line-height: 1.35;
+      margin: 0 auto 13px; max-width: 340px;
+    }
+    .sub {
+      color: var(--muted); font-size: 14px; line-height: 1.7;
+      max-width: 315px; margin: 0 auto 27px;
+    }
+    .buttons {
+      display: flex; align-items: center; justify-content: center;
+      gap: 12px; min-height: 62px; flex-wrap: wrap;
+    }
+    button {
+      border: 0; border-radius: 999px; padding: 15px 23px;
+      font: 650 14px/1.2 inherit; cursor: pointer;
+      transition: transform .25s ease, box-shadow .25s ease, opacity .25s ease, background .25s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    button:focus-visible { outline: 3px solid #b77b8d; outline-offset: 4px; }
+    #yesBtn {
+      color: white; background: linear-gradient(135deg, #cf8fa0, #b86f86);
+      box-shadow: 0 9px 20px rgba(184,111,134,.25);
+      transform-origin: center;
+      position: relative; z-index: 2;
+    }
+    #yesBtn:active { filter: brightness(.97); }
+    #noBtn { color: #8c727d; background: #f0e8eb; }
+    #noBtn:active { transform: scale(.96); }
+    .hint { min-height: 22px; margin: 17px 0 0; font-size: 12px; color: #a18c95; }
+    .signature { margin-top: 24px; font: italic 13px Georgia, serif; color: #a58b96; }
+    .hidden { display: none !important; }
+    .success-icon { font-size: 35px; margin: 2px 0 15px; }
+    .success h1 { font-size: clamp(37px, 10vw, 51px); }
+    .success .sub { margin-bottom: 20px; }
+    .note {
+      margin: 22px auto 0; padding: 17px 18px; border-radius: 18px;
+      background: rgba(242,229,235,.72); color: #755d68;
+      font: italic 16px/1.6 Georgia, serif;
+    }
+    .again {
+      margin-top: 20px; background: transparent; color: #9b7887;
+      text-decoration: underline; text-underline-offset: 4px; padding: 9px 12px;
+      font-weight: 500;
+    }
+    .heart {
+      position: fixed; bottom: -30px; pointer-events: none; z-index: 5;
+      animation: floatUp var(--duration, 5s) ease-in forwards;
+      opacity: 0; font-size: var(--size, 18px);
+      filter: drop-shadow(0 4px 8px rgba(173,103,129,.18));
+    }
+    @keyframes floatUp {
+      0% { transform: translate3d(0,0,0) rotate(0deg) scale(.7); opacity: 0; }
+      12% { opacity: .9; }
+      100% { transform: translate3d(var(--drift, 30px), -110vh, 0) rotate(35deg) scale(1.25); opacity: 0; }
+    }
+    @media (max-width: 360px) {
+      .photo { height: 155px; }
+      button { padding: 14px 18px; }
+      .buttons { gap: 8px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
+  </style>
 </head>
 <body>
-<main class="wrap" aria-live="polite">
-<section class="card invite" id="invite">
-<div class="topline"><span class="dot"></span><span>A little invitation</span><span class="dot"></span></div>
-<svg class="flower" viewBox="0 0 180 190" role="img" aria-label="A bright sunflower">
-<defs><radialGradient id="center" cx="38%" cy="30%"><stop stop-color="#87512f"/><stop offset=".52" stop-color="#5c3928"/><stop offset="1" stop-color="#38291f"/></radialGradient><linearGradient id="petal" x2="0" y2="1"><stop stop-color="#ffe89a"/><stop offset=".72" stop-color="#f1c557"/><stop offset="1" stop-color="#dc9b3e"/></linearGradient></defs>
-<path d="M90 90c-3 34-4 63 0 91" fill="none" stroke="#55764c" stroke-width="8" stroke-linecap="round"/><path d="M87 141c-29-20-42-9-43 2 16 13 31 13 45 5m6-22c25-22 40-13 43-2-13 16-27 19-43 13" fill="#6e9058" stroke="#55764c" stroke-width="2" stroke-linejoin="round"/>
-<g fill="url(#petal)" stroke="#e8b64f" stroke-width="1.1"><ellipse cx="90" cy="28" rx="13" ry="26"/><ellipse cx="90" cy="28" rx="13" ry="26" transform="rotate(30 90 64)"/><ellipse cx="90" cy="28" rx="13" ry="26" transform="rotate(60 90 64)"/><ellipse cx="90" cy="28" rx="13" ry="26" transform="rotate(90 90 64)"/><ellipse cx="90" cy="28" rx="13" ry="26" transform="rotate(120 90 64)"/><ellipse cx="90" cy="28" rx="13" ry="26" transform="rotate(150 90 64)"/><ellipse cx="90" cy="28" rx="13" ry="26" transform="rotate(180 90 64)"/><ellipse cx="90" cy="28" rx="13" ry="26" transform="rotate(210 90 64)"/><ellipse cx="90" cy="28" rx="13" ry="26" transform="rotate(240 90 64)"/><ellipse cx="90" cy="28" rx="13" ry="26" transform="rotate(270 90 64)"/><ellipse cx="90" cy="28" rx="13" ry="26" transform="rotate(300 90 64)"/><ellipse cx="90" cy="28" rx="13" ry="26" transform="rotate(330 90 64)"/></g>
-<circle cx="90" cy="64" r="26" fill="url(#center)"/><g fill="#dba44c" opacity=".88"><circle cx="81" cy="56" r="1.6"/><circle cx="98" cy="54" r="1.4"/><circle cx="104" cy="67" r="1.6"/><circle cx="86" cy="74" r="1.3"/><circle cx="76" cy="66" r="1.2"/><circle cx="94" cy="62" r="1.3"/><circle cx="88" cy="52" r="1.2"/><circle cx="100" cy="76" r="1.1"/></g>
-<path d="M78 177q12 7 24 0" fill="none" stroke="#8a9a66" stroke-width="2" stroke-linecap="round"/>
-</svg>
-<div class="eyebrow">for a cinnamon girl with sunflower vibes</div>
-<h1>Fancy an <em>evening walk?</em></h1>
-<p class="message">A gentle evening stroll, a little fresh air, and good conversation with my favorite <strong>sunshine-bringer.</strong></p>
-<div class="buttons"><button class="btn yes" id="yes" type="button">Yes, sounds lovely <span aria-hidden="true">🌻</span></button><button class="btn no" id="no" type="button">No, maybe another time</button></div>
-<p class="hint" id="hint" aria-live="polite"></p><p class="bottom-note">easy steps · good company · no rush</p>
-</section>
-<section class="card success" id="success" aria-labelledby="success-title" aria-hidden="true">
-<svg class="flower" viewBox="0 0 180 190" aria-hidden="true"><defs><radialGradient id="center2" cx="38%" cy="30%"><stop stop-color="#87512f"/><stop offset=".52" stop-color="#5c3928"/><stop offset="1" stop-color="#38291f"/></radialGradient><linearGradient id="petal2" x2="0" y2="1"><stop stop-color="#ffe89a"/><stop offset=".72" stop-color="#f1c557"/><stop offset="1" stop-color="#dc9b3e"/></linearGradient></defs><path d="M90 90c-3 34-4 63 0 91" fill="none" stroke="#55764c" stroke-width="8" stroke-linecap="round"/><path d="M87 141c-29-20-42-9-43 2 16 13 31 13 45 5m6-22c25-22 40-13 43-2-13 16-27 19-43 13" fill="#6e9058" stroke="#55764c" stroke-width="2" stroke-linejoin="round"/><g fill="url(#petal2)" stroke="#e8b64f" stroke-width="1.1"><ellipse cx="90" cy="28" rx="13" ry="26"/><ellipse cx="90" cy="28" rx="13" ry="26" transform="rotate(30 90 64)"/><ellipse cx="90" cy="28" rx="13" ry="26" transform="rotate(60 90 64)"/><ellipse cx="90" cy="28" rx="13" ry="26" transform="rotate(90 90 64)"/><ellipse cx="90" cy="28" rx="13" ry="26" transform="rotate(120 90 64)"/><ellipse cx="90" cy="28" rx="13" ry="26" transform="rotate(150 90 64)"/><ellipse cx="90" cy="28" rx="13" ry="26" transform="rotate(180 90 64)"/><ellipse cx="90" cy="28" rx="13" ry="26" transform="rotate(210 90 64)"/><ellipse cx="90" cy="28" rx="13" ry="26" transform="rotate(240 90 64)"/><ellipse cx="90" cy="28" rx="13" ry="26" transform="rotate(270 90 64)"/><ellipse cx="90" cy="28" rx="13" ry="26" transform="rotate(300 90 64)"/><ellipse cx="90" cy="28" rx="13" ry="26" transform="rotate(330 90 64)"/></g><circle cx="90" cy="64" r="26" fill="url(#center2)"/><g fill="#dba44c"><circle cx="81" cy="56" r="1.6"/><circle cx="98" cy="54" r="1.4"/><circle cx="104" cy="67" r="1.6"/><circle cx="86" cy="74" r="1.3"/><circle cx="76" cy="66" r="1.2"/><circle cx="94" cy="62" r="1.3"/><circle cx="88" cy="52" r="1.2"/><circle cx="100" cy="76" r="1.1"/></g></svg>
-<h2 id="success-title">That’s a really <span>good choice!</span></h2><p>I’m so glad you said yes. Let’s pick a lovely evening for our walk. 🌻</p><div class="smile" aria-hidden="true">☀</div>
-</section>
-</main>
-<script>
-const yes=document.getElementById('yes'), no=document.getElementById('no'), hint=document.getElementById('hint');let noCount=0;
-no.addEventListener('click',()=>{noCount++;const size=14+noCount*2;const padY=14+noCount;const padX=19+noCount*2;yes.style.fontSize=size+'px';yes.style.padding=padY+'px '+padX+'px';yes.style.minHeight=Math.max(51,size*1.3+padY*2)+'px';hint.textContent=noCount===1?'The yes button got bigger! 🌻':'The yes button got bigger again! 🌻';hint.classList.add('show')});yes.addEventListener('click',()=>{document.getElementById('invite').classList.add('hidden');const success=document.getElementById('success');success.classList.add('visible');success.setAttribute('aria-hidden','false');for(let i=0;i<28;i++){const p=document.createElement('span');p.className='petal';p.textContent=i%2?'✦':'✿';p.style.left=(Math.random()*100)+'vw';p.style.setProperty('--drift',(Math.random()*120-60)+'px');p.style.animationDelay=(Math.random()*.7)+'s';p.style.fontSize=(12+Math.random()*13)+'px';document.body.appendChild(p);setTimeout(()=>p.remove(),3800)}});
-</script>
+  <div class="grain" aria-hidden="true"></div>
+
+  <main class="card">
+    <section id="invitation">
+      <div class="photo" aria-hidden="true">
+        <div class="moon"></div><div class="hill"></div><div class="hill two"></div><div class="path"></div>
+      </div>
+      <p class="eyebrow">a tiny invitation</p>
+      <h1>One little question...</h1>
+      <p class="question" id="question">Would you like to go on a walk with me?</p>
+      <p class="sub">No big plans. Just a little walk, a lovely conversation, and some time together. 🌷</p>
+      <div class="buttons">
+        <button id="yesBtn" type="button">Yesss! Let's go ❤️</button>
+        <button id="noBtn" type="button">No 🙈</button>
+      </div>
+      <p class="hint" id="hint" aria-live="polite"></p>
+      <p class="signature">thought of you when I made this ♡</p>
+    </section>
+
+    <section id="success" class="success hidden" aria-live="polite">
+      <div class="success-icon">🌷</div>
+      <p class="eyebrow">well, this made me smile</p>
+      <h1>A lovely walk awaits! ♡</h1>
+      <p class="question">A walk with you sounds lovely.</p>
+      <p class="sub">Let's find a little time, take the long way, and let the conversation wander.</p>
+      <div class="note">“Some of the nicest moments are the simplest ones. I'm looking forward to this one.”</div>
+      <p class="signature">I'll bring the smiles. You just bring yourself. ✨</p>
+      <button class="again" id="againBtn" type="button">Read the invitation again</button>
+    </section>
+  </main>
+
+  <script>
+    const yesBtn = document.getElementById('yesBtn');
+    const noBtn = document.getElementById('noBtn');
+    const hint = document.getElementById('hint');
+    const invitation = document.getElementById('invitation');
+    const success = document.getElementById('success');
+    const againBtn = document.getElementById('againBtn');
+
+    let noCount = 0;
+    const playfulMessages = [
+      "Are you sure? The evening would be nicer with you. 🌙",
+      "I'll even let you choose the walking route. 🌷",
+      "Just a walk and good conversation... pretty please? 🥹",
+      "The Yes button is getting a little hopeful. 💗",
+      "Okay, it's clearly rooting for us now. ✨",
+      "No pressure, though. Your choice always matters. 🤍"
+    ];
+
+    noBtn.addEventListener('click', () => {
+      noCount += 1;
+      const scale = Math.min(1 + noCount * 0.19, 2.35);
+      const noScale = Math.max(1 - noCount * 0.075, 0.58);
+      yesBtn.style.transform = `scale(${scale})`;
+      noBtn.style.transform = `scale(${noScale})`;
+      hint.textContent = playfulMessages[Math.min(noCount - 1, playfulMessages.length - 1)];
+      if (noCount >= 5) noBtn.textContent = "Still no 🙈";
+      if (noCount >= 8) {
+        hint.textContent = "No worries. The invitation is here whenever you'd like. 🤍";
+        yesBtn.style.transform = `scale(2.35)`;
+      }
+    });
+
+    yesBtn.addEventListener('click', () => {
+      invitation.classList.add('hidden');
+      success.classList.remove('hidden');
+      burstHearts();
+    });
+
+    againBtn.addEventListener('click', () => {
+      success.classList.add('hidden');
+      invitation.classList.remove('hidden');
+      noCount = 0;
+      yesBtn.style.transform = '';
+      noBtn.style.transform = '';
+      noBtn.textContent = 'No 🙈';
+      hint.textContent = '';
+    });
+
+    function burstHearts() {
+      const symbols = ['♡', '♥', '💕', '✿', '🤍'];
+      for (let i = 0; i < 24; i++) {
+        setTimeout(() => {
+          const heart = document.createElement('span');
+          heart.className = 'heart';
+          heart.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+          heart.style.left = `${Math.random() * 100}vw`;
+          heart.style.setProperty('--duration', `${4 + Math.random() * 3}s`);
+          heart.style.setProperty('--size', `${14 + Math.random() * 20}px`);
+          heart.style.setProperty('--drift', `${-50 + Math.random() * 100}px`);
+          document.body.appendChild(heart);
+          heart.addEventListener('animationend', () => heart.remove());
+        }, i * 110);
+      }
+    }
+  </script>
 </body>
 </html>
-
